@@ -90,13 +90,6 @@ Dessa forma, o projeto demonstra como técnicas de Ciência de Dados podem ser a
 - Avaliação da aplicação de técnicas de Machine Learning;
 - Evolução do sistema de apoio à gestão dos processos.
 
-## Evolução do Projeto — Práticas Extensionistas IV
-
-Este projeto dá continuidade ao sistema desenvolvido em Práticas Extensionistas III, com o objetivo de melhorar o controle e a análise dos processos de documentação de veículos em um despachante.
-
-A proposta é utilizar técnicas de Ciência de Dados e Inteligência Artificial para organizar informações, acompanhar indicadores e estudar a possibilidade de estimar o tempo necessário para concluir os atendimentos.
-
-O projeto utiliza como estudo aplicado o **Despachante Jumbo**, com registros anonimizados para preservar as informações dos clientes.
 
 ### Sprint 4 — Tratamento e Análise Exploratória dos Dados
 
